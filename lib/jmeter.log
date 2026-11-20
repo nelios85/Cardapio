@@ -1,0 +1,1606 @@
+2026-11-18 23:36:12,647 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-18 23:36:12,683 INFO o.a.j.JMeter: Loading user properties from: C:\Users\nelio\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-11-18 23:36:12,683 INFO o.a.j.JMeter: Loading system properties from: C:\Users\nelio\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: java.version=21.0.10
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: os.version=10.0
+2026-11-18 23:36:12,692 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-11-18 23:36:12,693 INFO o.a.j.JMeter: java.awt.headless=null
+2026-11-18 23:36:12,693 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-18 23:36:12,693 INFO o.a.j.JMeter: Available Processors =12
+2026-11-18 23:36:12,706 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-18 23:36:12,706 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-18 23:36:12,706 INFO o.a.j.JMeter: JMeterHome=C:\Users\nelio\tools\apache-jmeter-5.6.3
+2026-11-18 23:36:12,706 INFO o.a.j.JMeter: user.dir  =C:\eclipse-workspace\Cardapio\lib
+2026-11-18 23:36:12,706 INFO o.a.j.JMeter: PWD       =C:\eclipse-workspace\Cardapio\lib
+2026-11-18 23:36:12,708 INFO o.a.j.JMeter: IP: 192.168.100.4 Name: nelios85 FullName: host.docker.internal
+2026-11-18 23:36:12,722 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2026-11-18 23:36:13,032 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2026-11-19 17:46:56,450 INFO o.a.j.s.FileServer: Default base='C:\eclipse-workspace\Cardapio\lib'
+2026-11-19 17:46:56,456 INFO o.a.j.s.FileServer: Set new base='C:\eclipse-workspace\Cardapio\lib'
+2026-11-19 17:46:56,704 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-19 17:46:56,740 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-19 17:46:56,742 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-19 17:48:48,519 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-19 17:51:45,127 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-19 17:51:45,127 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-19 17:51:45,127 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-19 17:51:45,127 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-19 17:58:22,656 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-19 17:58:22,658 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 17:58:22,658 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 17:58:22,658 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-19 17:58:22,658 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-19 17:58:22,721 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-11-19 17:58:22,798 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Acessando Cardápio
+2026-11-19 17:58:22,798 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Acessando Cardápio.
+2026-11-19 17:58:22,798 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-19 17:58:22,798 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-11-19 17:58:22,805 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-1
+2026-11-19 17:58:22,842 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-19 17:58:22,842 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-19 17:58:22,846 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = nelios85
+2026-11-19 17:58:22,861 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-19 17:58:22,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-2
+2026-11-19 17:58:23,000 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-3
+2026-11-19 17:58:23,100 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-4
+2026-11-19 17:58:23,201 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-5
+2026-11-19 17:58:23,300 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-6
+2026-11-19 17:58:23,400 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-7
+2026-11-19 17:58:23,500 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-8
+2026-11-19 17:58:23,601 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-9
+2026-11-19 17:58:23,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-10
+2026-11-19 17:58:23,800 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-11
+2026-11-19 17:58:23,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-12
+2026-11-19 17:58:24,000 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-13
+2026-11-19 17:58:24,100 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-14
+2026-11-19 17:58:24,198 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-15
+2026-11-19 17:58:24,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-16
+2026-11-19 17:58:24,399 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-17
+2026-11-19 17:58:24,498 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-18
+2026-11-19 17:58:24,599 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-19
+2026-11-19 17:58:24,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-20
+2026-11-19 17:58:24,798 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-21
+2026-11-19 17:58:24,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-22
+2026-11-19 17:58:25,001 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-23
+2026-11-19 17:58:25,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-24
+2026-11-19 17:58:25,199 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-25
+2026-11-19 17:58:25,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-26
+2026-11-19 17:58:25,399 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-27
+2026-11-19 17:58:25,500 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-28
+2026-11-19 17:58:25,599 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-29
+2026-11-19 17:58:25,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-30
+2026-11-19 17:58:25,798 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-31
+2026-11-19 17:58:25,899 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-32
+2026-11-19 17:58:26,001 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-33
+2026-11-19 17:58:26,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-34
+2026-11-19 17:58:26,200 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-35
+2026-11-19 17:58:26,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-36
+2026-11-19 17:58:26,399 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-37
+2026-11-19 17:58:26,500 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-38
+2026-11-19 17:58:26,598 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-39
+2026-11-19 17:58:26,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-40
+2026-11-19 17:58:26,800 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-41
+2026-11-19 17:58:26,899 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-42
+2026-11-19 17:58:26,999 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-43
+2026-11-19 17:58:27,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-44
+2026-11-19 17:58:27,198 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-45
+2026-11-19 17:58:27,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-46
+2026-11-19 17:58:27,398 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-47
+2026-11-19 17:58:27,499 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-48
+2026-11-19 17:58:27,599 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-49
+2026-11-19 17:58:27,700 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-50
+2026-11-19 17:58:27,799 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-51
+2026-11-19 17:58:27,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-52
+2026-11-19 17:58:28,000 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-53
+2026-11-19 17:58:28,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-54
+2026-11-19 17:58:28,198 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-55
+2026-11-19 17:58:28,300 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-56
+2026-11-19 17:58:28,400 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-57
+2026-11-19 17:58:28,499 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-58
+2026-11-19 17:58:28,598 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-59
+2026-11-19 17:58:28,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-60
+2026-11-19 17:58:28,798 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-61
+2026-11-19 17:58:28,899 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-62
+2026-11-19 17:58:29,000 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-63
+2026-11-19 17:58:29,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-64
+2026-11-19 17:58:29,200 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-65
+2026-11-19 17:58:29,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-66
+2026-11-19 17:58:29,400 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-67
+2026-11-19 17:58:29,499 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-68
+2026-11-19 17:58:29,601 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-69
+2026-11-19 17:58:29,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-70
+2026-11-19 17:58:29,799 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-71
+2026-11-19 17:58:29,899 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-72
+2026-11-19 17:58:29,999 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-73
+2026-11-19 17:58:30,099 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-74
+2026-11-19 17:58:30,199 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-75
+2026-11-19 17:58:30,300 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-76
+2026-11-19 17:58:30,399 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-77
+2026-11-19 17:58:30,500 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-78
+2026-11-19 17:58:30,599 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-79
+2026-11-19 17:58:30,699 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-80
+2026-11-19 17:58:30,799 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-81
+2026-11-19 17:58:30,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-82
+2026-11-19 17:58:30,999 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-83
+2026-11-19 17:58:31,101 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-84
+2026-11-19 17:58:31,201 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-85
+2026-11-19 17:58:31,301 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-86
+2026-11-19 17:58:31,401 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-87
+2026-11-19 17:58:31,500 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-88
+2026-11-19 17:58:31,600 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-89
+2026-11-19 17:58:31,700 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-90
+2026-11-19 17:58:31,800 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-91
+2026-11-19 17:58:31,899 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-92
+2026-11-19 17:58:31,999 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-93
+2026-11-19 17:58:32,100 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-94
+2026-11-19 17:58:32,199 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-95
+2026-11-19 17:58:32,299 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-96
+2026-11-19 17:58:32,398 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-97
+2026-11-19 17:58:32,498 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-98
+2026-11-19 17:58:32,599 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-99
+2026-11-19 17:58:32,700 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-100
+2026-11-19 17:59:22,804 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-1
+2026-11-19 17:59:22,804 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-1
+2026-11-19 17:59:22,806 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-2
+2026-11-19 17:59:22,806 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-2
+2026-11-19 17:59:22,808 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-3
+2026-11-19 17:59:22,809 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-3
+2026-11-19 17:59:22,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-6
+2026-11-19 17:59:22,809 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-6
+2026-11-19 17:59:22,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-7
+2026-11-19 17:59:22,814 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-7
+2026-11-19 17:59:22,815 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-13
+2026-11-19 17:59:22,815 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-13
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-16
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-24
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-16
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-24
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-9
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-9
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-15
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-15
+2026-11-19 17:59:22,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-14
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-14
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-33
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-33
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-12
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-17
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-12
+2026-11-19 17:59:22,818 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-17
+2026-11-19 17:59:22,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-32
+2026-11-19 17:59:22,819 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-32
+2026-11-19 17:59:22,821 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-28
+2026-11-19 17:59:22,821 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-28
+2026-11-19 17:59:22,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-43
+2026-11-19 17:59:22,822 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-43
+2026-11-19 17:59:22,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-37
+2026-11-19 17:59:22,822 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-37
+2026-11-19 17:59:22,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-31
+2026-11-19 17:59:22,823 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-31
+2026-11-19 17:59:22,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-27
+2026-11-19 17:59:22,823 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-27
+2026-11-19 17:59:22,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-34
+2026-11-19 17:59:22,824 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-34
+2026-11-19 17:59:22,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-41
+2026-11-19 17:59:22,825 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-41
+2026-11-19 17:59:22,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-42
+2026-11-19 17:59:22,825 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-42
+2026-11-19 17:59:22,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-39
+2026-11-19 17:59:22,826 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-39
+2026-11-19 17:59:22,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-53
+2026-11-19 17:59:22,827 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-53
+2026-11-19 17:59:22,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-51
+2026-11-19 17:59:22,827 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-51
+2026-11-19 17:59:22,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-55
+2026-11-19 17:59:22,828 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-55
+2026-11-19 17:59:22,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-54
+2026-11-19 17:59:22,829 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-54
+2026-11-19 17:59:22,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-65
+2026-11-19 17:59:22,829 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-65
+2026-11-19 17:59:22,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-59
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-56
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-59
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-56
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-57
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-62
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-57
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-62
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-60
+2026-11-19 17:59:22,830 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-60
+2026-11-19 17:59:22,831 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-63
+2026-11-19 17:59:22,831 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-63
+2026-11-19 17:59:22,831 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-66
+2026-11-19 17:59:22,832 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-66
+2026-11-19 17:59:22,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-70
+2026-11-19 17:59:22,832 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-70
+2026-11-19 17:59:22,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-69
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-64
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-69
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-64
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-67
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-72
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-68
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-72
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-67
+2026-11-19 17:59:22,833 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-68
+2026-11-19 17:59:22,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-73
+2026-11-19 17:59:22,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-76
+2026-11-19 17:59:22,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-77
+2026-11-19 17:59:22,835 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-73
+2026-11-19 17:59:22,835 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-77
+2026-11-19 17:59:22,835 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-76
+2026-11-19 17:59:22,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-78
+2026-11-19 17:59:22,835 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-78
+2026-11-19 17:59:22,836 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-83
+2026-11-19 17:59:22,836 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-83
+2026-11-19 17:59:22,836 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-84
+2026-11-19 17:59:22,836 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-84
+2026-11-19 17:59:22,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-85
+2026-11-19 17:59:22,838 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-85
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-90
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-94
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-90
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-91
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-94
+2026-11-19 17:59:22,840 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-91
+2026-11-19 17:59:22,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-98
+2026-11-19 17:59:22,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-97
+2026-11-19 17:59:22,842 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-98
+2026-11-19 17:59:22,842 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-97
+2026-11-19 17:59:22,939 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-11
+2026-11-19 17:59:22,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-11
+2026-11-19 17:59:23,203 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-92
+2026-11-19 17:59:23,204 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-92
+2026-11-19 17:59:23,468 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-50
+2026-11-19 17:59:23,468 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-50
+2026-11-19 17:59:23,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-82
+2026-11-19 17:59:23,734 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-82
+2026-11-19 17:59:23,998 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-25
+2026-11-19 17:59:23,999 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-25
+2026-11-19 17:59:24,262 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-58
+2026-11-19 17:59:24,262 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-58
+2026-11-19 17:59:24,531 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-47
+2026-11-19 17:59:24,531 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-47
+2026-11-19 17:59:24,795 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-99
+2026-11-19 17:59:24,795 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-99
+2026-11-19 17:59:25,063 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-88
+2026-11-19 17:59:25,063 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-88
+2026-11-19 17:59:25,332 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-18
+2026-11-19 17:59:25,332 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-18
+2026-11-19 17:59:25,596 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-26
+2026-11-19 17:59:25,596 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-26
+2026-11-19 17:59:25,863 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-5
+2026-11-19 17:59:25,864 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-5
+2026-11-19 17:59:26,115 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-100
+2026-11-19 17:59:26,115 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-100
+2026-11-19 17:59:26,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-4
+2026-11-19 17:59:26,381 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-4
+2026-11-19 17:59:26,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-96
+2026-11-19 17:59:26,642 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-96
+2026-11-19 17:59:26,909 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-48
+2026-11-19 17:59:26,909 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-48
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-10
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-10
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-21
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-8
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-35
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-8
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-52
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-30
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-35
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-93
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-23
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-38
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-71
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-20
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-86
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-46
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-23
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-45
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-75
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-44
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-21
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-87
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-44
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-79
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-87
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-19
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-79
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-75
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-45
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-71
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-29
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-38
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-49
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-29
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-80
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-49
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-81
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-86
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-80
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-36
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-93
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-30
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-36
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-40
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-89
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-40
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-61
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-95
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-52
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-22
+2026-11-19 17:59:26,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-74
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-95
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-22
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-74
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-61
+2026-11-19 17:59:26,968 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-89
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-20
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-46
+2026-11-19 17:59:26,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-19
+2026-11-19 17:59:26,969 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-81
+2026-11-19 17:59:26,969 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-19 17:59:26,970 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-11-19 18:00:44,615 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-19 18:00:44,615 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 18:00:44,616 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-11-19 18:00:44,654 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Acessando Cardápio
+2026-11-19 18:00:44,655 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Acessando Cardápio.
+2026-11-19 18:00:44,655 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-19 18:00:44,655 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-11-19 18:00:44,656 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-1
+2026-11-19 18:00:44,680 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-19 18:00:44,680 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-19 18:00:44,756 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-2
+2026-11-19 18:00:44,857 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-3
+2026-11-19 18:00:44,955 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-4
+2026-11-19 18:00:45,057 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-5
+2026-11-19 18:00:45,157 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-6
+2026-11-19 18:00:45,256 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-7
+2026-11-19 18:00:45,357 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-8
+2026-11-19 18:00:45,456 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-9
+2026-11-19 18:00:45,556 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-10
+2026-11-19 18:00:45,657 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-11
+2026-11-19 18:00:45,701 INFO o.a.j.g.a.Start: Stopping test
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-92
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-16
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-94
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-37
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-92
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-81
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-16
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-37
+2026-11-19 18:00:45,734 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-94
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-16
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-92
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-37
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-89
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-94
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-42
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-68
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-29
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-22
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-70
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-68
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-89
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-29
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-81
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-89
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-68
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-70
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-22
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-62
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-22
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-70
+2026-11-19 18:00:45,735 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-42
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-2
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-81
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-29
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-42
+2026-11-19 18:00:45,736 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-62
+2026-11-19 18:00:45,736 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-2 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-62
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-57
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-10
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-10
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-57
+2026-11-19 18:00:45,737 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-7
+2026-11-19 18:00:45,738 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-7 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-57
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-93
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-40
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-21
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-6
+2026-11-19 18:00:45,738 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-6 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-93
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-2
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-40
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-21
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-93
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-40
+2026-11-19 18:00:45,738 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-21
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-83
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-58
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-7
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-38
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-83
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-44
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-58
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-86
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-58
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-83
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-90
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-38
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-44
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-55
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-44
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-86
+2026-11-19 18:00:45,739 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-90
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-73
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-38
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-4
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-86
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-55
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-73
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-73
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-55
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-90
+2026-11-19 18:00:45,740 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-4 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-6
+2026-11-19 18:00:45,740 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-27
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-11
+2026-11-19 18:00:45,741 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-11 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-27
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-27
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-32
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-4
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-88
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-12
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-69
+2026-11-19 18:00:45,741 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-32
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-88
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-11
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-46
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-12
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-88
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-69
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-54
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-46
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-46
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-32
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-54
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-69
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-12
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-33
+2026-11-19 18:00:45,742 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-54
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-99
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-35
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-33
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-31
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-33
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-28
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-35
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-99
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-31
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-30
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-35
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-28
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-31
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-71
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-30
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-99
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-28
+2026-11-19 18:00:45,743 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-63
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-30
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-71
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-66
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-71
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-20
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-63
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-60
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-66
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-63
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-52
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-60
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-66
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-20
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-60
+2026-11-19 18:00:45,744 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-20
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-52
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-19
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-52
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-1
+2026-11-19 18:00:45,745 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-1 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-19
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-49
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-26
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-19
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-39
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-1
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-95
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-49
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-79
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-39
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-95
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-17
+2026-11-19 18:00:45,745 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-26
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-95
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-49
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-39
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-98
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-26
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-17
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-79
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-97
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-17
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-96
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-79
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-97
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-85
+2026-11-19 18:00:45,746 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-98
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-96
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-97
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-91
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-96
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-98
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-15
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-85
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-80
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-85
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-91
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-15
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-80
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-15
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-91
+2026-11-19 18:00:45,747 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-74
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-80
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-36
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-41
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-36
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-36
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-41
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-78
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-41
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-61
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-74
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-61
+2026-11-19 18:00:45,748 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-87
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-74
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-61
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-34
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-78
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-50
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-87
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-34
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-82
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-78
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-50
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-34
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-87
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-50
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-23
+2026-11-19 18:00:45,749 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-82
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-8
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-82
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-23
+2026-11-19 18:00:45,750 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-8 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-23
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-45
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-75
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-8
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-3
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-3
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-45
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-24
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-45
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-75
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-56
+2026-11-19 18:00:45,750 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-24
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-75
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-24
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-67
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-48
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-56
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-48
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-65
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-48
+2026-11-19 18:00:45,752 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-56
+2026-11-19 18:00:45,751 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-67
+2026-11-19 18:00:45,752 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-67
+2026-11-19 18:00:45,752 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-77
+2026-11-19 18:00:45,752 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-65
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-51
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-65
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-72
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-59
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-13
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-18
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-77
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-59
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-51
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-53
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-72
+2026-11-19 18:00:45,754 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-72
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-51
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-18
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-13
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-77
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-13
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-18
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-53
+2026-11-19 18:00:45,753 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-59
+2026-11-19 18:00:45,754 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-76
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-14
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-84
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-76
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-47
+2026-11-19 18:00:45,755 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-53
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-64
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-84
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-47
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-76
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-14
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-47
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-64
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-5
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-84
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-5
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-64
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-14
+2026-11-19 18:00:45,756 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-9
+2026-11-19 18:00:45,756 WARN o.a.j.t.JMeterThread: Interrupting: Acessando Cardápio 1-9 sampler: GET Itens Cardápio JSON
+2026-11-19 18:00:45,757 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-25
+2026-11-19 18:00:45,757 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-43
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Stopping: Acessando Cardápio 1-100
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-25
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-9
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-43
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-100
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-25
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-43
+2026-11-19 18:00:45,758 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-100
+2026-11-19 18:00:45,758 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-19 18:00:45,758 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-11-19 18:01:57,060 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-19 18:01:57,060 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 18:01:57,061 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-11-19 18:01:57,093 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Acessando Cardápio
+2026-11-19 18:01:57,094 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Acessando Cardápio.
+2026-11-19 18:01:57,094 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-19 18:01:57,094 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-11-19 18:01:57,095 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-1
+2026-11-19 18:01:57,109 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-19 18:01:57,109 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-19 18:01:57,195 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-2
+2026-11-19 18:01:57,296 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-3
+2026-11-19 18:01:57,396 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-4
+2026-11-19 18:01:57,496 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-5
+2026-11-19 18:01:57,596 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-6
+2026-11-19 18:01:57,696 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-7
+2026-11-19 18:01:57,795 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-8
+2026-11-19 18:01:57,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-9
+2026-11-19 18:01:57,996 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-10
+2026-11-19 18:01:58,095 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-11
+2026-11-19 18:01:58,194 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-12
+2026-11-19 18:01:58,295 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-13
+2026-11-19 18:01:58,395 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-14
+2026-11-19 18:01:58,495 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-15
+2026-11-19 18:01:58,596 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-16
+2026-11-19 18:01:58,694 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-17
+2026-11-19 18:01:58,794 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-18
+2026-11-19 18:01:58,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-19
+2026-11-19 18:01:58,995 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-20
+2026-11-19 18:01:59,096 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-21
+2026-11-19 18:01:59,196 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-22
+2026-11-19 18:01:59,295 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-23
+2026-11-19 18:01:59,394 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-24
+2026-11-19 18:01:59,494 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-25
+2026-11-19 18:01:59,594 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-26
+2026-11-19 18:01:59,696 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-27
+2026-11-19 18:01:59,795 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-28
+2026-11-19 18:01:59,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-29
+2026-11-19 18:01:59,996 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-30
+2026-11-19 18:02:00,097 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-31
+2026-11-19 18:02:00,194 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-32
+2026-11-19 18:02:00,295 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-33
+2026-11-19 18:02:00,397 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-34
+2026-11-19 18:02:00,495 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-35
+2026-11-19 18:02:00,595 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-36
+2026-11-19 18:02:00,695 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-37
+2026-11-19 18:02:00,796 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-38
+2026-11-19 18:02:00,900 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-39
+2026-11-19 18:02:00,994 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-40
+2026-11-19 18:02:01,096 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-41
+2026-11-19 18:02:01,196 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-42
+2026-11-19 18:02:01,297 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-43
+2026-11-19 18:02:01,395 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-44
+2026-11-19 18:02:01,496 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-45
+2026-11-19 18:02:01,597 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-46
+2026-11-19 18:02:01,697 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-47
+2026-11-19 18:02:01,796 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-48
+2026-11-19 18:02:01,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-49
+2026-11-19 18:02:01,995 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-50
+2026-11-19 18:02:02,096 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-51
+2026-11-19 18:02:02,200 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-52
+2026-11-19 18:02:02,295 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-53
+2026-11-19 18:02:02,402 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-54
+2026-11-19 18:02:02,495 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-55
+2026-11-19 18:02:02,597 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-56
+2026-11-19 18:02:02,694 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-57
+2026-11-19 18:02:02,797 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-58
+2026-11-19 18:02:02,896 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-59
+2026-11-19 18:02:02,995 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-60
+2026-11-19 18:02:03,098 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-61
+2026-11-19 18:02:03,199 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-62
+2026-11-19 18:02:03,296 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-63
+2026-11-19 18:02:03,396 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-64
+2026-11-19 18:02:03,499 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-65
+2026-11-19 18:02:03,597 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-66
+2026-11-19 18:02:03,695 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-67
+2026-11-19 18:02:03,797 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-68
+2026-11-19 18:02:03,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-69
+2026-11-19 18:02:03,995 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-70
+2026-11-19 18:02:04,097 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-71
+2026-11-19 18:02:04,197 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-72
+2026-11-19 18:02:04,298 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-73
+2026-11-19 18:02:04,396 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-74
+2026-11-19 18:02:04,498 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-75
+2026-11-19 18:02:04,594 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-76
+2026-11-19 18:02:04,697 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-77
+2026-11-19 18:02:04,795 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-78
+2026-11-19 18:02:04,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-79
+2026-11-19 18:02:04,999 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-80
+2026-11-19 18:02:05,095 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-81
+2026-11-19 18:02:05,197 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-82
+2026-11-19 18:02:05,297 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-83
+2026-11-19 18:02:05,397 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-84
+2026-11-19 18:02:05,496 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-85
+2026-11-19 18:02:05,596 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-86
+2026-11-19 18:02:05,697 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-87
+2026-11-19 18:02:05,797 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-88
+2026-11-19 18:02:05,896 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-89
+2026-11-19 18:02:05,996 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-90
+2026-11-19 18:02:06,096 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-91
+2026-11-19 18:02:06,198 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-92
+2026-11-19 18:02:06,296 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-93
+2026-11-19 18:02:06,396 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-94
+2026-11-19 18:02:06,497 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-95
+2026-11-19 18:02:06,595 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-96
+2026-11-19 18:02:06,696 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-97
+2026-11-19 18:02:06,796 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-98
+2026-11-19 18:02:06,895 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-99
+2026-11-19 18:02:06,995 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-100
+2026-11-19 18:02:57,096 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-5
+2026-11-19 18:02:57,096 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-5
+2026-11-19 18:02:57,098 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-15
+2026-11-19 18:02:57,098 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-15
+2026-11-19 18:02:57,099 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-22
+2026-11-19 18:02:57,099 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-22
+2026-11-19 18:02:57,099 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-3
+2026-11-19 18:02:57,100 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-3
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-13
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-23
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-6
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-23
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-6
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-13
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-39
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-39
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-32
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-32
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-21
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-21
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-24
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-44
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-75
+2026-11-19 18:02:57,102 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-24
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-75
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-44
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-72
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-72
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-16
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-16
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-27
+2026-11-19 18:02:57,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-33
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-73
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-10
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-27
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-10
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-33
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-73
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-26
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-26
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-76
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-29
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-76
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-45
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-45
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-48
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-29
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-57
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-48
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-59
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-57
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-59
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-58
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-58
+2026-11-19 18:02:57,105 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-67
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-69
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-81
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-67
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-19
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-69
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-30
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-62
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-30
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-54
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-80
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-54
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-49
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-62
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-80
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-81
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-19
+2026-11-19 18:02:57,106 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-49
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-70
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-65
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-65
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-70
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-74
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-74
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-83
+2026-11-19 18:02:57,107 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-82
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-78
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-83
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-78
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-66
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-84
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-66
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-82
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-60
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-77
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-60
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-93
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-84
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-93
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-77
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-91
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-86
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-89
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-91
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-86
+2026-11-19 18:02:57,108 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-87
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-96
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-87
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-96
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-89
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-97
+2026-11-19 18:02:57,110 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-97
+2026-11-19 18:02:57,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-99
+2026-11-19 18:02:57,110 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-99
+2026-11-19 18:02:57,146 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-37
+2026-11-19 18:02:57,146 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-37
+2026-11-19 18:02:57,399 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-7
+2026-11-19 18:02:57,400 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-7
+2026-11-19 18:02:57,661 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-47
+2026-11-19 18:02:57,662 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-47
+2026-11-19 18:02:57,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-2
+2026-11-19 18:02:57,917 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-2
+2026-11-19 18:02:58,182 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-28
+2026-11-19 18:02:58,182 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-28
+2026-11-19 18:02:58,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-25
+2026-11-19 18:02:58,434 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-25
+2026-11-19 18:02:58,700 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-34
+2026-11-19 18:02:58,700 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-34
+2026-11-19 18:02:58,966 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-17
+2026-11-19 18:02:58,966 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-17
+2026-11-19 18:02:59,232 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-92
+2026-11-19 18:02:59,232 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-92
+2026-11-19 18:02:59,499 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-53
+2026-11-19 18:02:59,499 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-53
+2026-11-19 18:02:59,766 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-20
+2026-11-19 18:02:59,766 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-20
+2026-11-19 18:03:00,033 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-51
+2026-11-19 18:03:00,033 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-51
+2026-11-19 18:03:00,295 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-98
+2026-11-19 18:03:00,295 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-98
+2026-11-19 18:03:00,549 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-40
+2026-11-19 18:03:00,549 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-40
+2026-11-19 18:03:00,802 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-12
+2026-11-19 18:03:00,802 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-12
+2026-11-19 18:03:01,068 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-52
+2026-11-19 18:03:01,068 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-52
+2026-11-19 18:03:01,326 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-64
+2026-11-19 18:03:01,326 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-64
+2026-11-19 18:03:01,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-61
+2026-11-19 18:03:01,585 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-61
+2026-11-19 18:03:01,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-71
+2026-11-19 18:03:01,838 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-71
+2026-11-19 18:03:02,100 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-42
+2026-11-19 18:03:02,100 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-42
+2026-11-19 18:03:02,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-56
+2026-11-19 18:03:02,367 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-56
+2026-11-19 18:03:02,623 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-8
+2026-11-19 18:03:02,623 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-8
+2026-11-19 18:03:02,884 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-46
+2026-11-19 18:03:02,884 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-46
+2026-11-19 18:03:03,152 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-95
+2026-11-19 18:03:03,152 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-95
+2026-11-19 18:03:03,418 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-18
+2026-11-19 18:03:03,419 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-18
+2026-11-19 18:03:03,685 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-50
+2026-11-19 18:03:03,685 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-50
+2026-11-19 18:03:03,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-94
+2026-11-19 18:03:03,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-94
+2026-11-19 18:03:04,201 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-63
+2026-11-19 18:03:04,202 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-63
+2026-11-19 18:03:04,469 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-9
+2026-11-19 18:03:04,469 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-9
+2026-11-19 18:03:04,733 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-11
+2026-11-19 18:03:04,733 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-11
+2026-11-19 18:03:04,975 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-55
+2026-11-19 18:03:04,975 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-55
+2026-11-19 18:03:05,237 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-14
+2026-11-19 18:03:05,237 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-14
+2026-11-19 18:03:05,505 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-36
+2026-11-19 18:03:05,505 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-36
+2026-11-19 18:03:05,760 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-100
+2026-11-19 18:03:05,760 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-100
+2026-11-19 18:03:06,020 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-31
+2026-11-19 18:03:06,020 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-31
+2026-11-19 18:03:06,272 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-85
+2026-11-19 18:03:06,272 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-85
+2026-11-19 18:03:06,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-38
+2026-11-19 18:03:06,527 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-38
+2026-11-19 18:03:06,793 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-90
+2026-11-19 18:03:06,793 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-90
+2026-11-19 18:03:07,058 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-1
+2026-11-19 18:03:07,058 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-1
+2026-11-19 18:03:07,316 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-88
+2026-11-19 18:03:07,316 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-88
+2026-11-19 18:03:07,574 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-4
+2026-11-19 18:03:07,574 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-4
+2026-11-19 18:03:07,834 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-43
+2026-11-19 18:03:07,834 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-43
+2026-11-19 18:03:08,092 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-79
+2026-11-19 18:03:08,092 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-79
+2026-11-19 18:03:08,349 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-41
+2026-11-19 18:03:08,349 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-41
+2026-11-19 18:03:08,616 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-68
+2026-11-19 18:03:08,616 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-68
+2026-11-19 18:03:08,886 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-35
+2026-11-19 18:03:08,886 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-35
+2026-11-19 18:03:08,886 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-19 18:03:08,887 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-11-19 18:31:41,757 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-19 18:31:41,758 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 18:31:41,758 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-11-19 18:31:41,804 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Acessando Cardápio
+2026-11-19 18:31:41,804 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Acessando Cardápio.
+2026-11-19 18:31:41,804 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-19 18:31:41,804 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-11-19 18:31:41,807 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-1
+2026-11-19 18:31:41,822 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-19 18:31:41,822 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-19 18:31:41,908 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-2
+2026-11-19 18:31:42,016 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-3
+2026-11-19 18:31:42,105 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-4
+2026-11-19 18:31:42,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-5
+2026-11-19 18:31:42,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-6
+2026-11-19 18:31:42,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-7
+2026-11-19 18:31:42,505 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-8
+2026-11-19 18:31:42,607 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-9
+2026-11-19 18:31:42,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-10
+2026-11-19 18:31:42,807 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-11
+2026-11-19 18:31:42,906 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-12
+2026-11-19 18:31:43,004 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-13
+2026-11-19 18:31:43,105 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-14
+2026-11-19 18:31:43,205 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-15
+2026-11-19 18:31:43,305 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-16
+2026-11-19 18:31:43,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-17
+2026-11-19 18:31:43,506 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-18
+2026-11-19 18:31:43,606 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-19
+2026-11-19 18:31:43,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-20
+2026-11-19 18:31:43,806 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-21
+2026-11-19 18:31:43,904 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-22
+2026-11-19 18:31:44,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-23
+2026-11-19 18:31:44,105 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-24
+2026-11-19 18:31:44,205 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-25
+2026-11-19 18:31:44,305 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-26
+2026-11-19 18:31:44,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-27
+2026-11-19 18:31:44,504 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-28
+2026-11-19 18:31:44,605 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-29
+2026-11-19 18:31:44,705 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-30
+2026-11-19 18:31:44,805 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-31
+2026-11-19 18:31:44,906 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-32
+2026-11-19 18:31:45,005 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-33
+2026-11-19 18:31:45,106 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-34
+2026-11-19 18:31:45,206 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-35
+2026-11-19 18:31:45,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-36
+2026-11-19 18:31:45,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-37
+2026-11-19 18:31:45,505 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-38
+2026-11-19 18:31:45,607 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-39
+2026-11-19 18:31:45,707 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-40
+2026-11-19 18:31:45,806 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-41
+2026-11-19 18:31:45,905 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-42
+2026-11-19 18:31:46,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-43
+2026-11-19 18:31:46,104 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-44
+2026-11-19 18:31:46,204 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-45
+2026-11-19 18:31:46,305 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-46
+2026-11-19 18:31:46,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-47
+2026-11-19 18:31:46,505 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-48
+2026-11-19 18:31:46,605 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-49
+2026-11-19 18:31:46,705 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-50
+2026-11-19 18:31:46,805 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-51
+2026-11-19 18:31:46,906 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-52
+2026-11-19 18:31:47,005 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-53
+2026-11-19 18:31:47,107 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-54
+2026-11-19 18:31:47,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-55
+2026-11-19 18:31:47,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-56
+2026-11-19 18:31:47,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-57
+2026-11-19 18:31:47,505 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-58
+2026-11-19 18:31:47,606 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-59
+2026-11-19 18:31:47,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-60
+2026-11-19 18:31:47,808 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-61
+2026-11-19 18:31:47,906 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-62
+2026-11-19 18:31:48,007 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-63
+2026-11-19 18:31:48,109 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-64
+2026-11-19 18:31:48,206 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-65
+2026-11-19 18:31:48,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-66
+2026-11-19 18:31:48,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-67
+2026-11-19 18:31:48,506 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-68
+2026-11-19 18:31:48,607 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-69
+2026-11-19 18:31:48,707 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-70
+2026-11-19 18:31:48,807 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-71
+2026-11-19 18:31:48,907 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-72
+2026-11-19 18:31:49,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-73
+2026-11-19 18:31:49,107 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-74
+2026-11-19 18:31:49,208 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-75
+2026-11-19 18:31:49,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-76
+2026-11-19 18:31:49,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-77
+2026-11-19 18:31:49,506 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-78
+2026-11-19 18:31:49,608 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-79
+2026-11-19 18:31:49,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-80
+2026-11-19 18:31:49,806 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-81
+2026-11-19 18:31:49,907 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-82
+2026-11-19 18:31:50,007 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-83
+2026-11-19 18:31:50,106 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-84
+2026-11-19 18:31:50,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-85
+2026-11-19 18:31:50,307 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-86
+2026-11-19 18:31:50,407 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-87
+2026-11-19 18:31:50,507 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-88
+2026-11-19 18:31:50,605 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-89
+2026-11-19 18:31:50,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-90
+2026-11-19 18:31:50,808 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-91
+2026-11-19 18:31:50,907 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-92
+2026-11-19 18:31:51,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-93
+2026-11-19 18:31:51,107 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-94
+2026-11-19 18:31:51,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-95
+2026-11-19 18:31:51,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-96
+2026-11-19 18:31:51,410 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-97
+2026-11-19 18:31:51,505 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-98
+2026-11-19 18:31:51,605 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-99
+2026-11-19 18:31:51,715 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-100
+2026-11-19 18:32:41,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-8
+2026-11-19 18:32:41,817 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-8
+2026-11-19 18:32:41,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-5
+2026-11-19 18:32:41,819 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-5
+2026-11-19 18:32:41,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-65
+2026-11-19 18:32:41,819 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-65
+2026-11-19 18:32:41,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-10
+2026-11-19 18:32:41,819 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-7
+2026-11-19 18:32:41,819 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-10
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-7
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-92
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-92
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-12
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-12
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-76
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-76
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-55
+2026-11-19 18:32:41,820 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-54
+2026-11-19 18:32:41,822 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-55
+2026-11-19 18:32:41,822 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-54
+2026-11-19 18:32:41,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-44
+2026-11-19 18:32:41,822 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-44
+2026-11-19 18:32:41,843 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-33
+2026-11-19 18:32:41,843 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-57
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-33
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-57
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-28
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-28
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-29
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-29
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-50
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-50
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-91
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-64
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-64
+2026-11-19 18:32:41,845 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-91
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-11
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-11
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-25
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-25
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-2
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-2
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-37
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-37
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-52
+2026-11-19 18:32:41,847 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-52
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-88
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-88
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-83
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-83
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-40
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-21
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-21
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-51
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-39
+2026-11-19 18:32:41,866 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-40
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-39
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-66
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-66
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-51
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-30
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-69
+2026-11-19 18:32:41,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-30
+2026-11-19 18:32:41,869 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-69
+2026-11-19 18:32:41,869 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-34
+2026-11-19 18:32:41,869 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-34
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-95
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-42
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-95
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-42
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-32
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-6
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-32
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-84
+2026-11-19 18:32:41,917 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-6
+2026-11-19 18:32:41,918 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-84
+2026-11-19 18:32:41,937 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-78
+2026-11-19 18:32:41,937 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-49
+2026-11-19 18:32:41,937 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-97
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-97
+2026-11-19 18:32:41,937 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-41
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-49
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-16
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-41
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-78
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-89
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-31
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-31
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-96
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-16
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-96
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-89
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-61
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-61
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-90
+2026-11-19 18:32:41,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-87
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-90
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-56
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-87
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-56
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-20
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-20
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-86
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-86
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-15
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-15
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-94
+2026-11-19 18:32:41,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-94
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-62
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-62
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-19
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-19
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-85
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-1
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-1
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-63
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-81
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-53
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-63
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-81
+2026-11-19 18:32:42,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-67
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-67
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-53
+2026-11-19 18:32:42,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-22
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-58
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-68
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-58
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-85
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-68
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-24
+2026-11-19 18:32:42,006 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-93
+2026-11-19 18:32:42,005 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-22
+2026-11-19 18:32:42,006 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-24
+2026-11-19 18:32:42,006 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-93
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-75
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-75
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-74
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-74
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-60
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-60
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-82
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-82
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-43
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-73
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-43
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-14
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-14
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-80
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-80
+2026-11-19 18:32:42,023 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-73
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-70
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-4
+2026-11-19 18:32:42,028 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-70
+2026-11-19 18:32:42,029 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-4
+2026-11-19 18:32:42,029 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-38
+2026-11-19 18:32:42,029 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-71
+2026-11-19 18:32:42,029 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-36
+2026-11-19 18:32:42,029 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-38
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-71
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-36
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-59
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-59
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-72
+2026-11-19 18:32:42,030 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-72
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-47
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-9
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-47
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-9
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-98
+2026-11-19 18:32:42,070 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-3
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-98
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-3
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-27
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-27
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-18
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-18
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-79
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-79
+2026-11-19 18:32:42,071 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-45
+2026-11-19 18:32:42,072 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-45
+2026-11-19 18:32:42,072 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-17
+2026-11-19 18:32:42,072 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-35
+2026-11-19 18:32:42,072 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-35
+2026-11-19 18:32:42,073 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-17
+2026-11-19 18:32:42,073 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-77
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-13
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-77
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-13
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-46
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-26
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-46
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-26
+2026-11-19 18:32:42,074 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-48
+2026-11-19 18:32:42,075 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-48
+2026-11-19 18:32:42,076 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-23
+2026-11-19 18:32:42,076 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-100
+2026-11-19 18:32:42,076 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-23
+2026-11-19 18:32:42,076 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-100
+2026-11-19 18:32:42,084 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-99
+2026-11-19 18:32:42,085 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-99
+2026-11-19 18:32:42,085 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-19 18:32:42,085 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-11-19 18:35:39,751 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-19 18:35:39,751 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-19 18:35:39,752 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-11-19 18:35:39,803 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Acessando Cardápio
+2026-11-19 18:35:39,803 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Acessando Cardápio.
+2026-11-19 18:35:39,803 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-19 18:35:39,803 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-11-19 18:35:39,803 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-1
+2026-11-19 18:35:39,814 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-19 18:35:39,814 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-19 18:35:39,913 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-2
+2026-11-19 18:35:40,007 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-3
+2026-11-19 18:35:40,114 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-4
+2026-11-19 18:35:40,204 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-5
+2026-11-19 18:35:40,304 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-6
+2026-11-19 18:35:40,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-7
+2026-11-19 18:35:40,504 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-8
+2026-11-19 18:35:40,604 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-9
+2026-11-19 18:35:40,704 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-10
+2026-11-19 18:35:40,804 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-11
+2026-11-19 18:35:40,905 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-12
+2026-11-19 18:35:41,004 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-13
+2026-11-19 18:35:41,105 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-14
+2026-11-19 18:35:41,204 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-15
+2026-11-19 18:35:41,304 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-16
+2026-11-19 18:35:41,404 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-17
+2026-11-19 18:35:41,504 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-18
+2026-11-19 18:35:41,605 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-19
+2026-11-19 18:35:41,704 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-20
+2026-11-19 18:35:41,804 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-21
+2026-11-19 18:35:41,903 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-22
+2026-11-19 18:35:42,004 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-23
+2026-11-19 18:35:42,104 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-24
+2026-11-19 18:35:42,204 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-25
+2026-11-19 18:35:42,304 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-26
+2026-11-19 18:35:42,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-27
+2026-11-19 18:35:42,504 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-28
+2026-11-19 18:35:42,610 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-29
+2026-11-19 18:35:42,704 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-30
+2026-11-19 18:35:42,805 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-31
+2026-11-19 18:35:42,904 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-32
+2026-11-19 18:35:43,005 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-33
+2026-11-19 18:35:43,104 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-34
+2026-11-19 18:35:43,205 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-35
+2026-11-19 18:35:43,304 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-36
+2026-11-19 18:35:43,405 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-37
+2026-11-19 18:35:43,508 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-38
+2026-11-19 18:35:43,606 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-39
+2026-11-19 18:35:43,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-40
+2026-11-19 18:35:43,806 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-41
+2026-11-19 18:35:43,905 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-42
+2026-11-19 18:35:44,009 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-43
+2026-11-19 18:35:44,105 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-44
+2026-11-19 18:35:44,205 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-45
+2026-11-19 18:35:44,304 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-46
+2026-11-19 18:35:44,409 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-47
+2026-11-19 18:35:44,506 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-48
+2026-11-19 18:35:44,609 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-49
+2026-11-19 18:35:44,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-50
+2026-11-19 18:35:44,807 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-51
+2026-11-19 18:35:44,906 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-52
+2026-11-19 18:35:45,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-53
+2026-11-19 18:35:45,103 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-54
+2026-11-19 18:35:45,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-55
+2026-11-19 18:35:45,307 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-56
+2026-11-19 18:35:45,407 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-57
+2026-11-19 18:35:45,507 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-58
+2026-11-19 18:35:45,607 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-59
+2026-11-19 18:35:45,706 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-60
+2026-11-19 18:35:45,806 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-61
+2026-11-19 18:35:45,911 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-62
+2026-11-19 18:35:46,009 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-63
+2026-11-19 18:35:46,107 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-64
+2026-11-19 18:35:46,204 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-65
+2026-11-19 18:35:46,308 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-66
+2026-11-19 18:35:46,407 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-67
+2026-11-19 18:35:46,507 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-68
+2026-11-19 18:35:46,608 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-69
+2026-11-19 18:35:46,719 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-70
+2026-11-19 18:35:46,815 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-71
+2026-11-19 18:35:46,908 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-72
+2026-11-19 18:35:47,007 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-73
+2026-11-19 18:35:47,104 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-74
+2026-11-19 18:35:47,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-75
+2026-11-19 18:35:47,307 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-76
+2026-11-19 18:35:47,407 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-77
+2026-11-19 18:35:47,509 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-78
+2026-11-19 18:35:47,608 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-79
+2026-11-19 18:35:47,709 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-80
+2026-11-19 18:35:47,808 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-81
+2026-11-19 18:35:47,908 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-82
+2026-11-19 18:35:48,008 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-83
+2026-11-19 18:35:48,107 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-84
+2026-11-19 18:35:48,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-85
+2026-11-19 18:35:48,306 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-86
+2026-11-19 18:35:48,406 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-87
+2026-11-19 18:35:48,506 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-88
+2026-11-19 18:35:48,607 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-89
+2026-11-19 18:35:48,708 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-90
+2026-11-19 18:35:48,807 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-91
+2026-11-19 18:35:48,908 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-92
+2026-11-19 18:35:49,006 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-93
+2026-11-19 18:35:49,108 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-94
+2026-11-19 18:35:49,207 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-95
+2026-11-19 18:35:49,308 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-96
+2026-11-19 18:35:49,407 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-97
+2026-11-19 18:35:49,507 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-98
+2026-11-19 18:35:49,618 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-99
+2026-11-19 18:35:49,708 INFO o.a.j.t.JMeterThread: Thread started: Acessando Cardápio 1-100
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-76
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-75
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-44
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-26
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-26
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-7
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-75
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-76
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-7
+2026-11-19 18:36:39,816 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-44
+2026-11-19 18:36:39,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-35
+2026-11-19 18:36:39,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-69
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-35
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-69
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-17
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-17
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-83
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-83
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-98
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-98
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-55
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-55
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-46
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-46
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-96
+2026-11-19 18:36:39,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-14
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-96
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-34
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-34
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-14
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-1
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-1
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-48
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-48
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-3
+2026-11-19 18:36:39,868 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-3
+2026-11-19 18:36:39,869 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-82
+2026-11-19 18:36:39,869 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-82
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-22
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-61
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-33
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-22
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-16
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-16
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-61
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-33
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-77
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-38
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-23
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-77
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-86
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-38
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-86
+2026-11-19 18:36:39,900 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-23
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-85
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-11
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-85
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-11
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-10
+2026-11-19 18:36:39,902 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-10
+2026-11-19 18:36:39,903 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-4
+2026-11-19 18:36:39,903 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-4
+2026-11-19 18:36:39,903 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-99
+2026-11-19 18:36:39,903 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-99
+2026-11-19 18:36:39,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-62
+2026-11-19 18:36:39,931 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-62
+2026-11-19 18:36:39,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-47
+2026-11-19 18:36:39,933 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-47
+2026-11-19 18:36:39,933 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-39
+2026-11-19 18:36:39,933 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-39
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-91
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-91
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-74
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-74
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-43
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-43
+2026-11-19 18:36:39,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-6
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-6
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-41
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-88
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-87
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-41
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-37
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-87
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-40
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-40
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-52
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-88
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-81
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-52
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-25
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-60
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-60
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-20
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-95
+2026-11-19 18:36:39,935 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-37
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-20
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-25
+2026-11-19 18:36:39,936 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-95
+2026-11-19 18:36:39,937 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-81
+2026-11-19 18:36:39,939 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-9
+2026-11-19 18:36:39,939 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-30
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-54
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-59
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-54
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-30
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-9
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-78
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-78
+2026-11-19 18:36:39,940 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-59
+2026-11-19 18:36:39,941 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-68
+2026-11-19 18:36:39,941 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-68
+2026-11-19 18:36:39,982 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-63
+2026-11-19 18:36:39,982 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-63
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-27
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-27
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-50
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-94
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-50
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-94
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-79
+2026-11-19 18:36:39,983 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-79
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-28
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-28
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-71
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-73
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-65
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-73
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-71
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-65
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-29
+2026-11-19 18:36:39,984 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-29
+2026-11-19 18:36:39,985 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-36
+2026-11-19 18:36:39,985 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-2
+2026-11-19 18:36:39,985 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-2
+2026-11-19 18:36:39,985 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-36
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-42
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-70
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-66
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-42
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-66
+2026-11-19 18:36:39,998 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-70
+2026-11-19 18:36:39,999 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-93
+2026-11-19 18:36:39,999 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-93
+2026-11-19 18:36:39,999 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-56
+2026-11-19 18:36:39,999 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-56
+2026-11-19 18:36:39,999 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-49
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-49
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-84
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-12
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-64
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-84
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-64
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-12
+2026-11-19 18:36:40,000 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-51
+2026-11-19 18:36:40,001 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-51
+2026-11-19 18:36:40,001 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-72
+2026-11-19 18:36:40,001 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-72
+2026-11-19 18:36:40,001 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-19
+2026-11-19 18:36:40,002 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-19
+2026-11-19 18:36:40,002 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-24
+2026-11-19 18:36:40,002 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-24
+2026-11-19 18:36:40,002 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-53
+2026-11-19 18:36:40,002 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-53
+2026-11-19 18:36:40,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-45
+2026-11-19 18:36:40,003 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-45
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-80
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-80
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-31
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-21
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-31
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-8
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-8
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-97
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-21
+2026-11-19 18:36:40,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-18
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-18
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-97
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-57
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-57
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-90
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-90
+2026-11-19 18:36:40,015 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-5
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-67
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-15
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-5
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-67
+2026-11-19 18:36:40,016 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-15
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-32
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-92
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-32
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-13
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-92
+2026-11-19 18:36:40,044 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-13
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-100
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-100
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-89
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Acessando Cardápio 1-58
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-89
+2026-11-19 18:36:40,065 INFO o.a.j.t.JMeterThread: Thread finished: Acessando Cardápio 1-58
+2026-11-19 18:36:40,066 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-19 18:36:40,066 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

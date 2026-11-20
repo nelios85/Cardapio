@@ -19,8 +19,12 @@ repositories {
 }
 
 dependencies {
-
+	
+	// Source: https://mvnrepository.com/artifact/com.mysql/mysql-connector-j
+	implementation("com.mysql:mysql-connector-j:9.4.0")
+	
 	implementation("com.google.code.gson:gson:2.15.0")
+	
     // Use JUnit Jupiter for testing.
     testImplementation(libs.junit.jupiter)
 

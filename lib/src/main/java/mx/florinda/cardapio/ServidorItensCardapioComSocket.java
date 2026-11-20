@@ -16,7 +16,7 @@ import com.google.gson.Gson;
 
 public class ServidorItensCardapioComSocket {
 
-	private static final Database database = new Database();
+	private static final Database database = new InMemoryDatabase();
 
 	public static void main(String[] args) throws Exception {
 
